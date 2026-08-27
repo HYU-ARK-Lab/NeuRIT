@@ -4,14 +4,6 @@ This repository contains the implementation of **NeuRIT**, a neuron-guided
 instruction-tuning framework for improving the robustness of retrieval-augmented
 language models (RALMs) against irrelevant or noisy retrieved contexts.
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2604.02194"><strong>Paper</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://github.com/Jaemin0730/NeuRIT"><strong>Code</strong></a>
-  &nbsp;|&nbsp;
-  <a href="https://huggingface.co/Jaemin0730/NeuRIT"><strong>Model</strong></a>
-</p>
-
 ## Overview
 
 <p align="center">
@@ -294,16 +286,7 @@ CUDA_VISIBLE_DEVICES=0 python3 bergen.py retriever="splade-v3" generator="NeuRIT
 CUDA_VISIBLE_DEVICES=0 python3 bergen.py retriever="splade-v3" generator="NeuRIT" dataset="kilt_triviaqa" +dataset_split=dev
 ```
 
-## Citation
 
-If you find this repository useful, please cite our paper:
-
-```bibtex
-@misc{kim2026neuroritneuronguidedinstructiontuning,
-      title={Neuro-RIT: Neuron-Guided Instruction Tuning for Robust Retrieval-Augmented Language Model}, 
-      author={Jaemin Kim and Jae O Lee and Sumyeong Ahn and Seo Yeon Park},
-      year={2026},
-      eprint={2604.02194},
       archivePrefix={arXiv},
       primaryClass={cs.CL},
       url={https://arxiv.org/abs/2604.02194}, 
