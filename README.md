@@ -153,10 +153,19 @@ format expected by `1_calculate_attribution_topbottom.py`.
 
 The paper uses approximately 400 HotpotQA training samples for neuron mining.
 
-For Phase 2, prepare:
+Phase 2 Data Preparation
 
-- an EOT-supervision dataset for irrelevant-neuron denoising; and
+For Phase 2, prepare the following two datasets:
+
+- an EOT-supervision dataset for irrelevant-neuron denoising.
 - a relevant-summary dataset for noise-filtering enhancement.
+
+Example scripts for constructing these datasets are provided in the Phase2/ directory:
+
+- EOT-supervision / denoising: Phase2/make_denoising.py
+- Relevant-summary: Phase2/qwen_make_relevant_summary.py
+
+These scripts can be used as references for preparing the Phase 2 training data in the expected format.
 
 ## Running NeuRIT
 
