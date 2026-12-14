@@ -301,3 +301,9 @@ CUDA_VISIBLE_DEVICES=0 python3 bergen.py retriever="splade-v3" generator="NeuRIT
       url={https://arxiv.org/abs/2604.02194}, 
 }
 ```
+
+## Acknowledgment
+
+본 연구의 일부 실험은 정부(과학기술정보통신부)의 재원으로 정보통신산업진흥원(NIPA)의 「첨단 GPU 활용 지원 사업」에 참여하여 수행되었습니다(접수번호: 02-26-01-0091).
+
+Part of the experiments in this work was supported by the Advanced GPU Utilization Support Program of the National IT Industry Promotion Agency (NIPA), funded by the Government of the Republic of Korea (Ministry of Science and ICT) (No. 02-26-01-0091).
